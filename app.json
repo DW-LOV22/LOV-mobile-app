@@ -1,0 +1,40 @@
+{
+  "expo": {
+    "name": "Ladies of the Valley",
+    "slug": "lov-app",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "light",
+    "splash": {
+      "image": "./assets/splash.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#F9F4F3"
+    },
+    "ios": {
+      "supportsTabletMode": true,
+      "bundleIdentifier": "com.lovapp.ladies-of-the-valley",
+      "buildNumber": "1",
+      "infoPlist": {
+        "NSUserNotificationsUsageDescription": "We send daily scripture and prayer reminders",
+        "UIUserInterfaceStyle": "Light"
+      }
+    },
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/adaptive-icon.png",
+        "backgroundColor": "#F9F4F3"
+      },
+      "package": "com.lovapp.ladies_of_the_valley"
+    },
+    "plugins": [
+      [
+        "expo-notifications",
+        {
+          "icon": "./assets/notification-icon.png",
+          "color": "#7B5CE5"
+        }
+      ]
+    ]
+  }
+}

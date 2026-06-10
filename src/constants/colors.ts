@@ -1,0 +1,15 @@
+export const Colors = {
+  violet: '#7B5CE5',
+  violetLight: '#B89FFF',
+  violetDark: '#4A2FAD',
+  rose: '#D9A8B0',
+  blush: '#F5EAE8',
+  charcoal: '#2B2B2B',
+  ink: '#1A1A2E',
+  white: '#FFFFFF',
+  mist: '#F9F4F3',
+  border: 'rgba(123,92,229,.15)',
+  lightGray: '#999999',
+  mediumGray: '#666666',
+  darkGray: '#555555',
+};
